@@ -1,0 +1,5 @@
+Ordenacion Hash Resultado:
+Clave 1 => Pera
+Clave 2 => Naranja
+Clave 3 => Manzana
+Clave 4 => Uva

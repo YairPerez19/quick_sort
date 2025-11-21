@@ -1,0 +1,4 @@
+3:Manzana
+1:Pera
+4:Uva
+2:Naranja
